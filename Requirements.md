@@ -69,12 +69,18 @@ Cons:
 ### https://openaq.org/#/map
 
 Features:
-* Colour coded air quality index markers (BC, CO, NO2, 03, PM10, PM2.5, SO2)
+* Colour coded pollutant markers (BC, CO, NO2, 03, PM10, PM2.5, SO2)
 * Live data
 * Indicates out of date readings
 * Details tooltip showing specific emissions level and data source
+* Comparison between locations
 
 Pros:
-* 
+* Out of date readings are clearly marked, allowing users to ignore those readings, or contact the data supplier to update their measurements
+* Comparison of data for individual locations gives user sense of contrast between rural and urban areas
+* Comparison chart is easily scalable and scrollable
 
 Cons:
+* No aggregated air quality index level, calculation has to be performed manually to understand total impact on health
+* Colour-coding is not as clear as other systems, with  brightness gradient instead of spectral gradient
+* Data appears sparse
