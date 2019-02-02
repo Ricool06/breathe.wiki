@@ -40,7 +40,10 @@ Cons:
 
 Features:
 * UK only
-* Static data
-* 
+* Static data (2016 only)
+* Shows emissions of specific chemical pollutants as well as particulate matter of varying sizes
+* Colour-coded, topographical map of pollution intensity in 1x1 km squares as opposed to discrete markers
+* Search by location
+* Shows emissions in metric tonnes
 
 ### https://openaq.org/#/map
