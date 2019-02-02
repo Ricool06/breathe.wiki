@@ -1,5 +1,3 @@
-## Existing Systems
-
 The following systems are examples of products similar to the proposed system. They will be analysed to ascertain high and low quality features, as well as pros and cons in the user experience.
 
 ### https://waqi.info/
