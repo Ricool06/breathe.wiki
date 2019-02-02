@@ -18,8 +18,15 @@ Features:
 * Live data
 
 Pros:
+* Good use of colour breaks down technical information effectively
+* Full screen mode allows more immersive experience
+* AQI is calculated by taking into account many types of particulates, so it is easy to infer the general effect on respiratory health
 
 Cons:
+* Overlapping markers prevent easy visibility of information
+* Map is part of a larger page, and requires keyboard to use zoom function
+* Forecast is on separate page, requiring tab switching or extra navigation
+* Site contains a lot of varying data, including weather forecasts, that cause information overload
 
 ### https://uk-air.defra.gov.uk/
 
