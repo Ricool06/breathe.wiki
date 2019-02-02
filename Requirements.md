@@ -10,8 +10,37 @@ The following systems are examples of products similar to the proposed system. T
 
 ### https://waqi.info/
 
+Features:
+* Interactive 2D geographical map
+* Colour coded air quality index markers (apparently for PM2.5)
+* Weather and air quality forecast for specific locations
+* Search by location
+* Live data
+
+Pros:
+
+Cons:
+
+
 ### https://uk-air.defra.gov.uk/
 
+Features:
+* UK only
+* Live data
+* Simple, aggregated forecasts
+* Interactive 2D geographical map of monitoring networks (does not show air quality directly)
+* Weekly & last hour data graphs (PM10, NOXasNO2, NO2, NO)
+* Information about monitoring sites
+
+Pros:
+
+Cons:
+
 ### http://naei.beis.gov.uk/emissionsapp/
+
+Features:
+* UK only
+* Static data
+* 
 
 ### https://openaq.org/#/map
