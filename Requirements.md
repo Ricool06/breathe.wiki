@@ -21,7 +21,6 @@ Pros:
 
 Cons:
 
-
 ### https://uk-air.defra.gov.uk/
 
 Features:
@@ -46,4 +45,18 @@ Features:
 * Search by location
 * Shows emissions in metric tonnes
 
+Pros:
+
+Cons:
+
 ### https://openaq.org/#/map
+
+Features:
+* Colour coded air quality index markers (BC, CO, NO2, 03, PM10, PM2.5, SO2)
+* Live data
+* Indicates out of date readings
+* Details tooltip showing specific emissions level and data source
+
+Pros:
+
+Cons:
