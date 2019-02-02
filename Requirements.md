@@ -39,8 +39,12 @@ Features:
 * Information about monitoring sites
 
 Pros:
+* Monitoring station information allows user to judge quality of data
+* Short explanations of how wind currents affect air quality forecasts
 
 Cons:
+* Information is spread throughout many pages, making the site hard to navigate
+* Forecast oversimplifies information, with specific locations and measurements not appearing on the map
 
 ### http://naei.beis.gov.uk/emissionsapp/
 
