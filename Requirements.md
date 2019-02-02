@@ -84,3 +84,13 @@ Cons:
 * No aggregated air quality index level, calculation has to be performed manually to understand total impact on health
 * Colour-coding is not as clear as other systems, with  brightness gradient instead of spectral gradient
 * Data appears sparse
+
+## Personas
+
+Angela the Asthmatic (Business Objective 1)
+
+Tina the Tourist (Business Objective 2)
+
+Alex the Activist (Business Objective 3)
+
+Emma the Educator (Business Objective 4)
