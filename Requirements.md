@@ -54,11 +54,17 @@ Features:
 * Shows emissions of specific chemical pollutants as well as particulate matter of varying sizes
 * Colour-coded, topographical map of pollution intensity in 1x1 km squares as opposed to discrete markers
 * Search by location
+* Selection of custom area gives a breakdown of the data in that area
 * Shows emissions in metric tonnes
 
 Pros:
+* Topographical map is visually attractive, and prevents obscuring any data points
+* Use for scientific purposes is evident, as individual chemical pollutants from different sources can be shown
+* Interface is simple, easy to navigate, and resides all on one page
 
 Cons:
+* Air quality index is not provided, so total impact on health is hard to infer
+* Static, historical data means that service cannot be used to prepare for health impacts
 
 ### https://openaq.org/#/map
 
