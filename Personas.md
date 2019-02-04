@@ -23,10 +23,12 @@
 
 #### Goals & Needs
 * To enjoy travelling the world
-* 
+* To retire early and explore the world
+* to live freely
 
 #### Dislikes
 * People going on about air pollution
+* Negativity in general
 
 ## Alex the Activist (Business Objective 3)
 🗣️
@@ -36,8 +38,14 @@
 * Active with healthy lungs
 
 #### Goals & Needs
+* To see governments and industry own up to pollution-causing practices and fix them
+* To have a large social reach
+* To get people motivated to join his cause
 
 #### Dislikes
+* Ignorance of global problems
+* Lack of accountability and sourcing
+* Violations of privacy
 
 ## Emma the Educator (Business Objective 4)
 👩‍🏫
