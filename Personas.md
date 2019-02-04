@@ -1,7 +1,32 @@
-Angela the Asthmatic (Business Objective 1)
+## Angela the Asthmatic (Business Objective 1)
+👩
+#### Details
 
-Tina the Tourist (Business Objective 2)
+#### Goals & Needs
 
-Alex the Activist (Business Objective 3)
+#### Dislikes
 
-Emma the Educator (Business Objective 4)
+## Tina the Tourist (Business Objective 2)
+🏃‍♀️
+#### Details
+
+#### Goals & Needs
+
+#### Dislikes
+
+## Alex the Activist (Business Objective 3)
+🗣️
+#### Details
+
+#### Goals & Needs
+
+#### Dislikes
+
+## Emma the Educator (Business Objective 4)
+👩‍🏫
+#### Details
+
+#### Goals & Needs
+
+#### Dislikes
+
