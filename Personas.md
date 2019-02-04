@@ -5,8 +5,14 @@
 * Walks to commute
 
 #### Goals & Needs
+* To control her symptoms so she can feel comfortable
+* To live a healthy, long life
+* To enjoy her walks to work
 
 #### Dislikes
+* Being ill
+* Being trapped inside
+* Unexpected asthma attacks
 
 ## Tina the Tourist (Business Objective 2)
 🏃‍♀️
@@ -16,9 +22,11 @@
 * Travels to different parts of the globe often
 
 #### Goals & Needs
-* Doesn't care much about air pollution
+* To enjoy travelling the world
+* 
 
 #### Dislikes
+* People going on about air pollution
 
 ## Alex the Activist (Business Objective 3)
 🗣️
