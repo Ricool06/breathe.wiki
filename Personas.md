@@ -55,6 +55,11 @@
 * Vocal about environmental issues, not actively campaigning though
 
 #### Goals & Needs
+* To teach a generation of children and young adults about the effects of pollution
+* To bring more scientifically literate people into leadership roles
+* To engage children in a classroom
 
 #### Dislikes
-
+* Esoteric, inaccessible knowledge
+* Unverified sources of information
+* Health problems in children
