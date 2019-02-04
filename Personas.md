@@ -63,3 +63,9 @@
 * Esoteric, inaccessible knowledge
 * Unverified sources of information
 * Health problems in children
+
+# Notes:
+* Angela personifies issues surrounding personal health and well-being.
+* Tina personifies the need for relaxed, casual, positive conversation starting. This is a challenging market for a product designed to talk about a very serious topic.
+* Alex personifies the requirement for virality and robust, persuasive information.
+* Emma personifies the need for accessibility, gamification, and transparency.
