@@ -20,3 +20,5 @@ Others considered, but not for full comparison:
 * Codefresh: 120 builds per month and 1 concurrent job.
 * buddy.works: 120 executions per month.
 * Semaphore CI: Only pay for what you use which is great, but the free tier only includes $20 of credit (1,300 build minutes) which means that a few stuck builds and I'll have to fork out money.
+
+Continuous integration example with Travis CI monorepo: https://github.com/Ricool06/travis-monorepo
