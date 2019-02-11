@@ -1,9 +1,9 @@
 Note: no 3rd party hosted solution has the ability to deal with private repos, therefore Ricool06/breathe will be the new place for the code, CI will push to the classroom repository after.
 
 ## Comparison Matrix 🏆💚💛🧡❤️
-| Tool              | Ease of Use/Experience | Monorepo Support | ? |
-| ----------------- | ---------------------- | ---------------- | - |
-| Travis CI         | 💚                     | 🧡               | 
+| Tool              | Ease of Use/Experience | Monorepo Support | ?  |
+| ----------------- | ---------------------- | ---------------- | -- |
+| Travis CI         | 💚                     | 🧡               | 🏆 |
 | Shippable         | 💛                     | ❤️                |
 | CircleCI          | 🧡                     | ❤️                |
 | Gitlab CI         | 🧡                     | 🧡               |
